@@ -11,9 +11,11 @@
 　
 # 스크럼
 <details>
-<summary>Week 1</summary>
+<summary>토글 접기/펼치기</summary>
 <div markdown="1">
-[7월 22일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-7%EC%9B%94-22%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+
+[개발규칙](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%8B-%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
+
 </div>
 </details>
    
