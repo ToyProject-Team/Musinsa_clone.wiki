@@ -14,7 +14,7 @@
 <summary>토글 접기/펼치기</summary>
 <div markdown="1">
 
-- [그라운드 룰](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%8E%AF-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [7월 22일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-7%EC%9B%94-22%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
 
 </div>
 </details>
