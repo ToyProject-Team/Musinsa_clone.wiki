@@ -11,11 +11,18 @@
 　
 # 스크럼
 <details>
-<summary>토글 접기/펼치기</summary>
+<summary>Week 1</summary>
 <div markdown="1">
-
 - [7월 22일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-7%EC%9B%94-22%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
-
+</div>
+</details>
+<details>
+<summary>Week 1</summary>
+<div markdown="1">
+- [7월 25일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-7%EC%9B%94-25%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [7월 26일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-7%EC%9B%94-26%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [7월 27일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-7%EC%9B%94-27%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [7월 29일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-7%EC%9B%94-29%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
 </div>
 </details>
    
