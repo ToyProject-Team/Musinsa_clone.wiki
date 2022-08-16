@@ -43,8 +43,18 @@
 
 </div>
 </details>
-   
-　
-# 회고록
+
+<details>
+<summary>Week 4</summary>
+<div markdown="1">
+
+- [8월 8일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-8%EC%9B%94-8%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [8월 9일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-8%EC%9B%94-9%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [8월 10일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-8%EC%9B%94-10%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [8월 11일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-8%EC%9B%94-11%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [8월 12일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-8%EC%9B%94-12%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+
+</div>
+</details>
    
 　
