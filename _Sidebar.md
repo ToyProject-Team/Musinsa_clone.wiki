@@ -7,6 +7,12 @@
    
 　
 # 계획 회의록
+- [Week1](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%9C-Week-1)
+- [Week2](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%9C-Week-2)
+- [Week3](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%9C-Week-3)
+- [Week4](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%9C-Week-4)
+- [Week5](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%9C-Week-5)
+- [Week6](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%9C-Week-6)
    
 　
 # 스크럼
