@@ -89,8 +89,8 @@
 - [8월 29일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-8%EC%9B%94-29%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
 - [8월 30일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-8%EC%9B%94-30%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
 - [8월 31일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-8%EC%9B%94-31%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
-- [9월 01일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-8%EC%9B%94-25%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
-- [9월 02일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-8%EC%9B%94-26%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [9월 01일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-9%EC%9B%94-01%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [9월 02일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-9%EC%9B%94-02%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
 
 </div>
 </details>
