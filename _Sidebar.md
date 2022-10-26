@@ -184,7 +184,7 @@
 <div markdown="1">
 
 - [10월 17일](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-10%EC%9B%94-17%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
-- [10월 18일 이후](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-10%EC%9B%94-18%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
+- [10월 18일 이후](https://github.com/ToyProject-Team/Musinsa_clone/wiki/%F0%9F%93%95-10%EC%9B%94-18%EC%9D%BC(%EC%9D%B4%ED%9B%84)-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)
 
 </div>
 </details>
